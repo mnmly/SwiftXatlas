@@ -1,0 +1,3 @@
+[submodule "external/xatlas"]
+	path = external/xatlas
+	url = git@github.com:jpcy/xatlas.git

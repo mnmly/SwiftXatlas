@@ -1,0 +1,1 @@
+../../../external/xatlas/source/xatlas/xatlas.h
